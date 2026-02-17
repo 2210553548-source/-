@@ -1,0 +1,8 @@
+
+{
+  "name": "拾语Lab - 语言直觉实验室",
+  "description": "观察他人的精妙表达，在潜移默化中滋养语言直觉。专注于从优质表达中萃取逻辑。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
